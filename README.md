@@ -6,4 +6,4 @@ Driven by a profound passion for software and AI, I specialize in developing inn
 
 ---
 
-You can find me here: [hafeed.tech](https://hafeed.tech/) • [GitHub](https://github.com/hafeedtech) • [Gist](https://gist.github.com/hafeedtech) • [LinkedIn](https://www.linkedin.com/in/hafid-hafidi/) • [X](https://x.com/hafeedtech_) • [Bluesky](https://bsky.app/profile/hafeedtech.bsky.social) • [Email](mailto:contact@hafeed.tech)
+You can find me here: [hafeed.tech](https://hafeed.tech/) • [GitHub](https://github.com/hafeedtech) • [Gist](https://gist.github.com/hafeedtech) • [LinkedIn](https://www.linkedin.com/in/hafid-hafidi/) • [X](https://x.com/hafeedtech_) • [Bluesky](https://bsky.app/profile/hafeedtech.bsky.social)
